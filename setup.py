@@ -11,9 +11,9 @@ with open('README.md', 'r') as fh:
 
 setuptools.setup(
     name='macpywm',
-    version='1.3',
+    version='1.4',
     author='Hiroyuki Ohsaki',
-    author_email='ohsaki@lsnl.jp',
+    author_email='code@lsnl.jp',
     description='A simple but extensible window manager for macOS',
     long_description=long_description,
     long_description_content_type='text/markdown',
